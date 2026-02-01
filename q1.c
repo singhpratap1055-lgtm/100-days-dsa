@@ -1,5 +1,5 @@
 
-///QUES1
+///ques1
 #include <stdio.h>
 
 int main() {
